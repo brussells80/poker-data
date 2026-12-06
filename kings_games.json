@@ -1,58 +1,6 @@
 [
   {
     "league": "Kings",
-    "name": "Easts Saturday",
-    "venue": "116",
-    "date": "2026-12-05 00:00:00",
-    "time": "13:00",
-    "buyin": 25,
-    "guarantee": 1000,
-    "late_reg": "15:30",
-    "entries": null,
-    "players_remaining": null,
-    "type": "Single rebuy"
-  },
-  {
-    "league": "Kings",
-    "name": "Rowers on Cooks Saturday",
-    "venue": "188",
-    "date": "2026-12-05 00:00:00",
-    "time": "13:00",
-    "buyin": 50,
-    "guarantee": 2000,
-    "late_reg": "15:30",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
-    "name": "Manly Leagues Saturday",
-    "venue": "185",
-    "date": "2026-12-05 00:00:00",
-    "time": "18:00",
-    "buyin": 120,
-    "guarantee": 5000,
-    "late_reg": "9:40",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
-    "name": "Churchills Saturday",
-    "venue": "186",
-    "date": "2026-12-05 00:00:00",
-    "time": "19:00",
-    "buyin": 60,
-    "guarantee": 5000,
-    "late_reg": "21:30",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x rebuy"
-  },
-  {
-    "league": "Kings",
     "name": "Scots Club Sunday Megastack",
     "venue": "166",
     "date": "2026-12-06 00:00:00",
@@ -378,6 +326,19 @@
   },
   {
     "league": "Kings",
+    "name": "Arena Sports Thursday",
+    "venue": "181",
+    "date": "2026-12-10 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
+  },
+  {
+    "league": "Kings",
     "name": "Churchills Thursday",
     "venue": "186",
     "date": "2026-12-10 00:00:00",
@@ -440,6 +401,19 @@
     "entries": null,
     "players_remaining": null,
     "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Arena Sports Friday",
+    "venue": "181",
+    "date": "2026-12-11 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
   },
   {
     "league": "Kings",
@@ -872,6 +846,19 @@
   },
   {
     "league": "Kings",
+    "name": "Arena Sports Thursday",
+    "venue": "181",
+    "date": "2026-12-17 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
+  },
+  {
+    "league": "Kings",
     "name": "Churchills Thursday",
     "venue": "186",
     "date": "2026-12-17 00:00:00",
@@ -934,6 +921,19 @@
     "entries": null,
     "players_remaining": null,
     "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Arena Sports Friday",
+    "venue": "181",
+    "date": "2026-12-18 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
   },
   {
     "league": "Kings",
@@ -1366,6 +1366,19 @@
   },
   {
     "league": "Kings",
+    "name": "Arena Sports Thursday",
+    "venue": "181",
+    "date": "2026-12-24 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
+  },
+  {
+    "league": "Kings",
     "name": "Churchills Thursday",
     "venue": "186",
     "date": "2026-12-24 00:00:00",
@@ -1428,6 +1441,19 @@
     "entries": null,
     "players_remaining": null,
     "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Arena Sports Friday",
+    "venue": "181",
+    "date": "2026-12-25 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
   },
   {
     "league": "Kings",
@@ -1860,6 +1886,19 @@
   },
   {
     "league": "Kings",
+    "name": "Arena Sports Thursday",
+    "venue": "181",
+    "date": "2026-12-31 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
+  },
+  {
+    "league": "Kings",
     "name": "Churchills Thursday",
     "venue": "186",
     "date": "2026-12-31 00:00:00",
@@ -1922,6 +1961,19 @@
     "entries": null,
     "players_remaining": null,
     "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Arena Sports Friday",
+    "venue": "181",
+    "date": "2027-01-01 00:00:00",
+    "time": "19:00",
+    "buyin": 30,
+    "guarantee": 2500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Single reload"
   },
   {
     "league": "Kings",
@@ -2169,5 +2221,57 @@
     "entries": null,
     "players_remaining": null,
     "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Churchills Tuesday Highroller",
+    "venue": "186",
+    "date": "2027-01-05 00:00:00",
+    "time": "18:00",
+    "buyin": 200,
+    "guarantee": null,
+    "late_reg": "9:20",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Rebuy"
+  },
+  {
+    "league": "Kings",
+    "name": "Bella Vista Hotel Tuesdays",
+    "venue": "187",
+    "date": "2027-01-05 00:00:00",
+    "time": "18:30",
+    "buyin": 150,
+    "guarantee": 10000,
+    "late_reg": "21:00",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Re entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Rocksia Hotel Tuesday",
+    "venue": "178",
+    "date": "2027-01-05 00:00:00",
+    "time": "19:00",
+    "buyin": 65,
+    "guarantee": 4000,
+    "late_reg": "9:40",
+    "entries": null,
+    "players_remaining": null,
+    "type": "2 x re-entry"
+  },
+  {
+    "league": "Kings",
+    "name": "Royal Oak Tuesday",
+    "venue": "108",
+    "date": "2027-01-05 00:00:00",
+    "time": "19:00",
+    "buyin": 20,
+    "guarantee": 500,
+    "late_reg": "21:30",
+    "entries": null,
+    "players_remaining": null,
+    "type": "Rebuy/addon"
   }
 ]
