@@ -21,15 +21,15 @@
     "name": "Game:",
     "venue": "Kings Live",
     "date": null,
-    "start_time": "2xRe-EntryGame:NL HEBuy-In:$250GTD:$150,000Prize Pool:$150,000Chips:40,000Entries:0Players:0Reg Ends:10Status:ScheduledStatus:InitiatingShow me more details...",
+    "start_time": "2xRe-EntryGame:NL HEBuy-In:$250GTD:$150,000Prize Pool:$150,000Chips:40,000Entries:152Players:50Reg Ends:10Status:OPEN (till level 10)Status:RunningShow me more details...",
     "buyin": "NL HE",
     "guarantee": "Buy-In:",
     "late_reg": "10",
     "clock": "$250",
     "type": "GTD:",
     "chips": "$150,000",
-    "entries": "0",
-    "players_remaining": "0"
+    "entries": "152",
+    "players_remaining": "50"
   },
   {
     "league": "Kings",
