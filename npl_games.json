@@ -11,7 +11,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12018.4,
+    "distance_km": 15055.8,
     "lat": null,
     "lng": null
   },
@@ -27,7 +27,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12038.4,
+    "distance_km": 15075.4,
     "lat": null,
     "lng": null
   },
@@ -43,7 +43,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12064.9,
+    "distance_km": 15102.2,
     "lat": null,
     "lng": null
   },
@@ -59,7 +59,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12109.5,
+    "distance_km": 15144.8,
     "lat": null,
     "lng": null
   },
@@ -75,7 +75,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12137.7,
+    "distance_km": 15169.0,
     "lat": null,
     "lng": null
   },
@@ -91,7 +91,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12168.0,
+    "distance_km": 15200.1,
     "lat": null,
     "lng": null
   },
@@ -107,7 +107,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12333.3,
+    "distance_km": 15354.5,
     "lat": null,
     "lng": null
   },
@@ -123,7 +123,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12601.4,
+    "distance_km": 15607.1,
     "lat": null,
     "lng": null
   },
@@ -139,7 +139,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12610.1,
+    "distance_km": 15616.0,
     "lat": null,
     "lng": null
   },
@@ -155,7 +155,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12614.2,
+    "distance_km": 15619.3,
     "lat": null,
     "lng": null
   },
@@ -171,7 +171,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12617.8,
+    "distance_km": 15622.9,
     "lat": null,
     "lng": null
   },
@@ -187,7 +187,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12621.8,
+    "distance_km": 15626.4,
     "lat": null,
     "lng": null
   },
@@ -203,7 +203,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12624.1,
+    "distance_km": 15628.5,
     "lat": null,
     "lng": null
   },
@@ -219,7 +219,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM - CASH GAME",
-    "distance_km": 12626.9,
+    "distance_km": 15631.5,
     "lat": null,
     "lng": null
   },
@@ -235,7 +235,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12627.4,
+    "distance_km": 15633.8,
     "lat": null,
     "lng": null
   },
@@ -251,7 +251,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12630.8,
+    "distance_km": 15637.8,
     "lat": null,
     "lng": null
   },
@@ -267,23 +267,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12632.5,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "league": "NPL",
-    "state": "NSW",
-    "name": "The Richmond Inn 7:00 PM",
-    "venue": "The Richmond Inn",
-    "suburb": "Hawkesbury",
-    "date": "2026-12-08",
-    "time": "7:00 PM",
-    "buyin": 35.0,
-    "guarantee": null,
-    "late_reg": null,
-    "type": "TEXAS HOLD 'EM",
-    "distance_km": 12637.2,
+    "distance_km": 15638.7,
     "lat": null,
     "lng": null
   },
@@ -299,7 +283,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12638.4,
+    "distance_km": 15644.3,
     "lat": null,
     "lng": null
   },
@@ -315,7 +299,23 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12639.9,
+    "distance_km": 15645.6,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "league": "NPL",
+    "state": "NSW",
+    "name": "The Richmond Inn 7:00 PM",
+    "venue": "The Richmond Inn",
+    "suburb": "Hawkesbury",
+    "date": "2026-12-08",
+    "time": "7:00 PM",
+    "buyin": 35.0,
+    "guarantee": null,
+    "late_reg": null,
+    "type": "TEXAS HOLD 'EM",
+    "distance_km": 15646.2,
     "lat": null,
     "lng": null
   },
@@ -331,7 +331,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12657.4,
+    "distance_km": 15662.0,
     "lat": null,
     "lng": null
   },
@@ -347,7 +347,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12687.3,
+    "distance_km": 15685.4,
     "lat": null,
     "lng": null
   },
@@ -363,23 +363,7 @@
     "guarantee": null,
     "late_reg": null,
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12702.8,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "league": "NPL",
-    "state": "NSW",
-    "name": "Oberon Rsl Club 7:00 AM",
-    "venue": "Oberon Rsl Club",
-    "suburb": "Blue Mountains",
-    "date": "2026-12-08",
-    "time": "7:00 AM",
-    "buyin": 0,
-    "guarantee": null,
-    "late_reg": "8:30 AM",
-    "type": "TEXAS HOLD 'EM",
-    "distance_km": 12716.1,
+    "distance_km": 15699.3,
     "lat": null,
     "lng": null
   },
@@ -395,7 +379,23 @@
     "guarantee": 200.0,
     "late_reg": "8:30 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12726.4,
+    "distance_km": 15721.1,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "league": "NPL",
+    "state": "NSW",
+    "name": "Oberon Rsl Club 7:00 AM",
+    "venue": "Oberon Rsl Club",
+    "suburb": "Blue Mountains",
+    "date": "2026-12-08",
+    "time": "7:00 AM",
+    "buyin": 0,
+    "guarantee": null,
+    "late_reg": "8:30 AM",
+    "type": "TEXAS HOLD 'EM",
+    "distance_km": 15727.1,
     "lat": null,
     "lng": null
   },
@@ -411,23 +411,7 @@
     "guarantee": 500.0,
     "late_reg": "7:45 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12745.7,
-    "lat": null,
-    "lng": null
-  },
-  {
-    "league": "NPL",
-    "state": "NSW",
-    "name": "Empire Hotel Goulburn 6:30 PM",
-    "venue": "Empire Hotel Goulburn",
-    "suburb": "Southern Tablelands",
-    "date": "2026-12-08",
-    "time": "6:30 PM",
-    "buyin": 20.0,
-    "guarantee": null,
-    "late_reg": "8:15 PM",
-    "type": "TEXAS HOLD 'EM",
-    "distance_km": 12779.1,
+    "distance_km": 15738.9,
     "lat": null,
     "lng": null
   },
@@ -443,7 +427,23 @@
     "guarantee": null,
     "late_reg": "8:30 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12788.1,
+    "distance_km": 15777.2,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "league": "NPL",
+    "state": "NSW",
+    "name": "Goulburn Golf Club 6:30 PM",
+    "venue": "Goulburn Golf Club",
+    "suburb": "Southern Tablelands",
+    "date": "2026-12-08",
+    "time": "6:30 PM",
+    "buyin": 20.0,
+    "guarantee": null,
+    "late_reg": "8:30 PM",
+    "type": "TEXAS HOLD 'EM",
+    "distance_km": 15780.6,
     "lat": null,
     "lng": null
   },
@@ -459,7 +459,7 @@
     "guarantee": 100.0,
     "late_reg": "8:00 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12805.5,
+    "distance_km": 15793.9,
     "lat": null,
     "lng": null
   },
@@ -475,7 +475,7 @@
     "guarantee": 2500.0,
     "late_reg": "8:30 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 12849.7,
+    "distance_km": 15847.4,
     "lat": null,
     "lng": null
   },
@@ -491,7 +491,7 @@
     "guarantee": null,
     "late_reg": "8:30 PM",
     "type": "TEXAS HOLD 'EM",
-    "distance_km": 13044.3,
+    "distance_km": 16058.5,
     "lat": null,
     "lng": null
   }
