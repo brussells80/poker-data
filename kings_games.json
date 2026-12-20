@@ -118,19 +118,6 @@
   },
   {
     "league": "Kings",
-    "name": "Silverwater Hotel Monday",
-    "venue": "176",
-    "date": "2026-12-21 00:00:00",
-    "time": "19:00",
-    "buyin": 40,
-    "guarantee": 2000,
-    "late_reg": "9:20",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
     "name": "Tea Gardens Bondi Junction",
     "venue": "167",
     "date": "2026-12-21 00:00:00",
@@ -638,19 +625,6 @@
   },
   {
     "league": "Kings",
-    "name": "Silverwater Hotel Monday",
-    "venue": "176",
-    "date": "2026-12-28 00:00:00",
-    "time": "19:00",
-    "buyin": 40,
-    "guarantee": 2000,
-    "late_reg": "9:20",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
     "name": "Tea Gardens Bondi Junction",
     "venue": "167",
     "date": "2026-12-28 00:00:00",
@@ -1158,19 +1132,6 @@
   },
   {
     "league": "Kings",
-    "name": "Silverwater Hotel Monday",
-    "venue": "176",
-    "date": "2027-01-04 00:00:00",
-    "time": "19:00",
-    "buyin": 40,
-    "guarantee": 2000,
-    "late_reg": "9:20",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
     "name": "Tea Gardens Bondi Junction",
     "venue": "167",
     "date": "2027-01-04 00:00:00",
@@ -1678,19 +1639,6 @@
   },
   {
     "league": "Kings",
-    "name": "Silverwater Hotel Monday",
-    "venue": "176",
-    "date": "2027-01-11 00:00:00",
-    "time": "19:00",
-    "buyin": 40,
-    "guarantee": 2000,
-    "late_reg": "9:20",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
-  },
-  {
-    "league": "Kings",
     "name": "Tea Gardens Bondi Junction",
     "venue": "167",
     "date": "2027-01-11 00:00:00",
@@ -2195,19 +2143,6 @@
     "entries": null,
     "players_remaining": null,
     "type": "Single $20 reload"
-  },
-  {
-    "league": "Kings",
-    "name": "Silverwater Hotel Monday",
-    "venue": "176",
-    "date": "2027-01-18 00:00:00",
-    "time": "19:00",
-    "buyin": 40,
-    "guarantee": 2000,
-    "late_reg": "9:20",
-    "entries": null,
-    "players_remaining": null,
-    "type": "2 x re-entry"
   },
   {
     "league": "Kings",
