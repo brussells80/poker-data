@@ -9,9 +9,9 @@
     "buyin": "Easts $10k GTD",
     "guarantee": "$90",
     "late_reg": null,
-    "clock": "$10,000",
+    "clock": "$17,360",
     "type": "20",
-    "chips": "1xRe-Entry",
+    "chips": "2xRe-Entry",
     "entries": null,
     "players_remaining": null
   },
@@ -21,15 +21,15 @@
     "name": "Game:",
     "venue": "Kings Live",
     "date": null,
-    "start_time": "Easts Bondi Junction $90 Entry, Single Rebuy $901xRe-EntryGame:NL HEBuy-In:$90GTD:$10,000Prize Pool:$10,000Chips:40,000Entries:0Players:0Reg Ends:8Status:ScheduledStatus:InitiatingShow me more details...",
+    "start_time": "Easts Bondi Junction $90 Entry, Single Rebuy $902xRe-EntryGame:NL HEBuy-In:$90GTD:$10,000Prize Pool:$17,360Chips:40,000Entries:217Players:165Reg Ends:8Status:OPEN (till level 8)Status:RunningShow me more details...",
     "buyin": "NL HE",
     "guarantee": "Buy-In:",
     "late_reg": "8",
     "clock": "$90",
     "type": "GTD:",
     "chips": "$10,000",
-    "entries": "0",
-    "players_remaining": "0"
+    "entries": "217",
+    "players_remaining": "165"
   },
   {
     "league": "Kings",
